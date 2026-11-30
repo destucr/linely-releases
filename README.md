@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="images/flow.gif" width="520" alt="Flow moving through the page one line at a time">
+  <img src="images/flow.gif" width="720" alt="Flow moving through the page one line at a time">
 </p>
 
 ## Install
