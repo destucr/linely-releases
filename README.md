@@ -18,16 +18,12 @@
 </p>
 
 <p align="center">
-  <img src="images/reading.png" alt="Reading Self-Reliance in Linely, with one line in focus">
+  <img src="images/flow.gif" width="720" alt="Flow moving through the page one line at a time">
 </p>
 
 ## Read one line at a time
 
 The line you're on stays sharp and the rest of the page fades back, so your place never slips. Move with the arrow keys, or turn on **Flow** and Linely moves at your own reading pace.
-
-<p align="center">
-  <img src="images/flow.gif" width="720" alt="Flow moving through the page one line at a time">
-</p>
 
 ## Night reading, neat edges
 
