@@ -4,7 +4,7 @@
 
 <h1 align="center">Linely</h1>
 
-<p align="center">A calm book reader for Mac that keeps your eyes on one line at a time.</p>
+<p align="center">Read one line at a time. An EPUB reader for Mac.</p>
 
 <p align="center">
   <a href="https://github.com/destucr/linely-releases/releases/latest"><img src="https://img.shields.io/github/v/release/destucr/linely-releases?label=version&color=4b5cff" alt="Latest version"></a>
