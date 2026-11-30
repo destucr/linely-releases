@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/icon.png" width="128" alt="Linely icon">
+  <img src="images/icon.png" width="96" alt="Linely icon">
 </p>
 
 <h1 align="center">Linely</h1>
@@ -18,31 +18,8 @@
 </p>
 
 <p align="center">
-  <img src="images/flow.gif" width="720" alt="Flow moving through the page one line at a time">
+  <img src="images/flow.gif" width="520" alt="Flow moving through the page one line at a time">
 </p>
-
-## Read one line at a time
-
-The line you're on stays sharp and the rest of the page fades back, so your place never slips. Move with the arrow keys, or turn on **Flow** and Linely moves at your own reading pace.
-
-## Night reading, neat edges
-
-Four themes, from bright paper to deep night. Turn on **Justify** for even edges on both sides.
-
-<p align="center">
-  <img src="images/night.png" alt="Night theme with justified text">
-</p>
-
-## Your books are already here
-
-There's nothing to import. Linely finds the books already on your Mac, in Apple Books, Downloads, iCloud Drive and Calibre.
-
-<p align="center">
-  <img src="images/welcome.png" width="560" alt="Welcome screen showing books found in each place">
-</p>
-
-- **Add one:** drop an EPUB on the window, or press **⌘O**.
-- **Store purchases** (Kindle, Kobo, Apple Book Store) are locked and won't open. DRM-free EPUBs work.
 
 ## Install
 
@@ -51,15 +28,28 @@ There's nothing to import. Linely finds the books already on your Mac, in Apple 
 
 ## First open
 
-Linely isn't from the App Store yet, so macOS asks once:
+macOS asks once, because Linely isn't from the App Store yet:
 
 1. Open Linely. When macOS says it can't check it, click **Done**.
 2. Go to **System Settings ▸ Privacy & Security** and click **Open Anyway**.
 
+## What it does
+
+- **One line at a time:** the line you're on stays sharp and the rest fades back. Use the arrow keys, or turn on **Flow** to move at your reading pace.
+- **No importing:** finds the EPUBs already in Apple Books, Downloads, iCloud Drive and Calibre.
+- **Add a book:** drop an EPUB on the window, or press **⌘O**.
+- **Make it yours:** four themes, text size, and **Justify** for even edges.
+- **Not supported:** Kindle, Kobo and Apple Book Store purchases (they're DRM-locked). DRM-free EPUBs work.
+
 ## Updates
 
-Linely tells you when a new version is out. You can also choose **Linely ▸ Check for Updates…**.
+Linely tells you when a new version is out. To check yourself, choose **Linely ▸ Check for Updates…**.
 
----
+<details>
+<summary>More screenshots</summary>
+<br>
+<p align="center"><img src="images/night.png" width="640" alt="Night theme with justified text"></p>
+<p align="center"><img src="images/welcome.png" width="420" alt="Welcome screen showing books found in each place"></p>
+</details>
 
 <sub>Screenshots show *Self-Reliance* by Ralph Waldo Emerson (1841, public domain).</sub>
