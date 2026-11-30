@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/destucr/linely-releases/releases/latest"><b>Download Linely</b></a> · 2 MB
+  <a href="https://github.com/destucr/linely-releases/releases/latest/download/Linely.dmg"><b>Download Linely</b></a> · 2 MB
 </p>
 
 <p align="center">
@@ -40,6 +40,10 @@ macOS asks once, because Linely isn't from the App Store yet:
 - **Add a book:** drop an EPUB on the window, or press **⌘O**.
 - **Make it yours:** four themes, text size, and **Justify** to line text up on both sides, like a printed book.
 - **Store books:** books bought in the Kindle, Kobo or Apple Books stores only open in those apps. Other EPUB files open fine, like free classics from Project Gutenberg.
+
+## Privacy
+
+Your books and reading stay on your Mac. The app counts that it was used, with no ID, and you can turn that off. [Read more](https://destucr.github.io/linely/privacy.html).
 
 ## Updates
 
