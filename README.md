@@ -4,7 +4,7 @@
 
 <h1 align="center">Linely</h1>
 
-<p align="center">Read one line at a time. An EPUB reader for Mac.</p>
+<p align="center">Linely highlights the line you’re reading, so it’s easier to focus. A free ebook reader for Mac.</p>
 
 <p align="center">
   <a href="https://github.com/destucr/linely-releases/releases/latest"><img src="https://img.shields.io/github/v/release/destucr/linely-releases?label=version&color=4b5cff" alt="Latest version"></a>
