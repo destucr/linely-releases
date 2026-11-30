@@ -39,7 +39,7 @@ macOS asks once, because Linely isn't from the App Store yet:
 - **No importing:** finds the EPUBs already in Apple Books, Downloads, iCloud Drive and Calibre.
 - **Add a book:** drop an EPUB on the window, or press **⌘O**.
 - **Make it yours:** four themes, text size, and **Justify** to line text up on both sides, like a printed book.
-- **Not supported:** Kindle, Kobo and Apple Book Store purchases (they're DRM-locked). DRM-free EPUBs work.
+- **Store books:** books bought in the Kindle, Kobo or Apple Books stores only open in those apps. Other EPUB files open fine, like free classics from Project Gutenberg.
 
 ## Updates
 
