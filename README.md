@@ -38,7 +38,7 @@ macOS asks once, because Linely isn't from the App Store yet:
 - **One line at a time:** the line you're on stays sharp and the rest fades back. Use the arrow keys, or turn on **Flow** to move at your reading pace.
 - **No importing:** finds the EPUBs already in Apple Books, Downloads, iCloud Drive and Calibre.
 - **Add a book:** drop an EPUB on the window, or press **⌘O**.
-- **Make it yours:** four themes, text size, and **Justify** for even edges.
+- **Make it yours:** four themes, text size, and **Justify** to line text up on both sides, like a printed book.
 - **Not supported:** Kindle, Kobo and Apple Book Store purchases (they're DRM-locked). DRM-free EPUBs work.
 
 ## Updates
