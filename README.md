@@ -25,6 +25,10 @@
 
 The line you're on stays sharp and the rest of the page fades back, so your place never slips. Move with the arrow keys, or turn on **Flow** and Linely moves at your own reading pace.
 
+<p align="center">
+  <img src="images/flow.gif" width="720" alt="Flow moving through the page one line at a time">
+</p>
+
 ## Night reading, neat edges
 
 Four themes, from bright paper to deep night. Turn on **Justify** for even edges on both sides.
