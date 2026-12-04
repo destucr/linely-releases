@@ -4,7 +4,7 @@
 
 <h1 align="center">Linely</h1>
 
-<p align="center">Linely highlights the line you’re reading, so it’s easier to focus. A free ebook reader for Mac.</p>
+<p align="center">Linely highlights the line you’re reading, so it’s easier to focus. A free EPUB reader for Mac. <a href="https://destucr.github.io/linely/">destucr.github.io/linely</a></p>
 
 <p align="center">
   <a href="https://github.com/destucr/linely-releases/releases/latest"><img src="https://img.shields.io/github/v/release/destucr/linely-releases?label=version&color=4b5cff" alt="Latest version"></a>
@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/destucr/linely-releases/releases/latest/download/Linely.dmg"><b>Download Linely</b></a> · 2 MB
+  <a href="https://github.com/destucr/linely-releases/releases/latest/download/Linely.dmg"><b>Download Linely</b></a> · 2 MB · <a href="https://destucr.github.io/linely/">Website</a>
 </p>
 
 <p align="center">
